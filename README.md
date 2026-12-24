@@ -1,6 +1,15 @@
 # Daemon downloads
 
-Installers for [Daemon](https://daemon.bitwise0x.com), a 3D desktop companion for macOS, Windows and Linux.
+<a href="https://daemon.bitwise0x.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://daemon.bitwise0x.com/og-night.png">
+    <img src="https://daemon.bitwise0x.com/og.png" alt="Daemon. It lives on the edges of your screen. Talks, plays, has your back" width="600">
+  </picture>
+</a>
+
+It lives on the edges of your screen. Talks, plays, has your back.
+
+Installers for [Daemon](https://daemon.bitwise0x.com) on macOS, Windows, Linux and Chromebook.
 
 Each release holds every installer for that version and a `SHA256SUMS` file with their checksums. The site's [Download page](https://daemon.bitwise0x.com/download) picks the right file for a computer.
 

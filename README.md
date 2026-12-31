@@ -1,10 +1,7 @@
 # Daemon downloads
 
 <a href="https://daemon.bitwise0x.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://daemon.bitwise0x.com/og-night.png">
-    <img src="https://daemon.bitwise0x.com/og.png" alt="Daemon. It lives on the edges of your screen. Talks, plays, has your back" width="600">
-  </picture>
+  <img src="daemon.webp" alt="Daemon. It lives on the edges of your screen. Talks, plays, has your back" width="720">
 </a>
 
 It lives on the edges of your screen. Talks, plays, has your back.

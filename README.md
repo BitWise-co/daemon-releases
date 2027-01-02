@@ -1,10 +1,10 @@
 # Daemon downloads
 
 <a href="https://daemon.bitwise0x.com">
-  <img src="daemon.webp" alt="Daemon. It lives on the edges of your screen. Talks, plays, has your back" width="720">
+  <img src="daemon.webp" alt="Daemon. Lives on the edges of your screen. Talks, plays, has your back" width="720">
 </a>
 
-It lives on the edges of your screen. Talks, plays, has your back.
+Lives on the edges of your screen. Talks, plays, has your back.
 
 Installers for [Daemon](https://daemon.bitwise0x.com) on macOS, Windows, Linux and Chromebook.
 
